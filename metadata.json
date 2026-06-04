@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Menu Planner",
+  "description": "A simple standalone app for Pakistani housewives to plan daily menus and generate authentic recipes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
